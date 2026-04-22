@@ -51,7 +51,7 @@ const CakeAssemblySection = () => {
             <h2 className="assembly-title">Build Your Dream Cake</h2>
             <div className="text-container">
                 <p className="assembly-text text-1">Start with a fluffy sponge base...</p>
-                <p className="assembly-text text-2">Add a layer of rich pink buttercream...</p>
+                <p className="assembly-text text-2">Add a layer of rich pink buttercream and peanut butter</p>
                 <p className="assembly-text text-3">Drizzle with decadent chocolate ganache...</p>
                 <p className="assembly-text text-4">Top with fresh berries and joy!</p>
             </div>
