@@ -1,0 +1,47 @@
+.gallery-section {
+    padding: 80px 40px;
+    background-color: #FFF0F5;
+    /* Lavender Blush */
+    text-align: center;
+}
+
+.gallery-section h2 {
+    font-family: 'Rowdies', cursive;
+    font-size: 4rem;
+    color: #FF69B4;
+    margin-bottom: 60px;
+}
+
+.gallery-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.gallery-item {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(255, 105, 180, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-10px);
+}
+
+.gallery-item img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.gallery-item p {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1.5rem;
+    color: #5D4037;
+    font-weight: 700;
+}

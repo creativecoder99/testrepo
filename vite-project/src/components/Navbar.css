@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Quicksand:wght@500&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 260px;
+  align-items: center;
+  padding: 36px 40px;
+  background-color: transparent;
+  color: #FF69B4;
+  /* Hot Pink */
+  font-family: 'Comic Neue', cursive, 'Quicksand', sans-serif;
+}
+
+.logo {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 54px;
+  padding-left: 200px;
+  font-size: 1.7rem;
+
+  color: #FF69B4;
+  /* Hot Pink */
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.nav-links li:hover {
+  color: #FFD700;
+  /* Gold */
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.login-btn,
+.signup-btn {
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 1.7rem;
+
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.login-btn {
+  background: #FF69B4;
+  /* Hot Pink */
+  color: #fff;
+  border: 1.5px solid #FF69B4;
+}
+
+.login-btn:hover {
+  background: #FF1493;
+  /* Deep Pink */
+  color: #fff;
+}
+
+.signup-btn {
+  background: #fff;
+  color: #FF69B4;
+  /* Hot Pink */
+}
+
+.signup-btn:hover {
+  background: #FF69B4;
+  color: #fff;
+}

@@ -1,0 +1,120 @@
+.cake-assembly-section {
+    height: 100vh;
+    width: 100%;
+    background: radial-gradient(circle at center, #FFFDD0, #FFB7C5);
+    /* Cream to pink radial */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+}
+
+.assembly-title {
+    font-family: 'Rowdies', cursive;
+    font-size: 4rem;
+    color: #FF69B4;
+    margin-bottom: 20px;
+    position: absolute;
+    top: 50px;
+    z-index: 10;
+}
+
+.assembly-text {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 2rem;
+    color: #5D4037;
+    margin-bottom: 40px;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    opacity: 0;
+    /* Hidden by default */
+    font-weight: 700;
+}
+
+.text-container {
+    position: absolute;
+    top: 150px;
+    width: 100%;
+    height: 60px;
+    z-index: 10;
+}
+
+.cake-stage {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.cake-layer {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    /* Blend mode to hide potential white backgrounds */
+    mix-blend-mode: multiply;
+    filter: contrast(1.1) brightness(1.05);
+    /* Slight pop */
+}
+
+.layer-base {
+    z-index: 1;
+    bottom: 50px;
+}
+
+.layer-frosting {
+    z-index: 2;
+    bottom: 120px;
+    /* Adjust based on image alignment */
+}
+
+.layer-drip {
+    z-index: 3;
+    bottom: 150px;
+    /* Adjust based on image alignment */
+}
+
+.layer-toppings {
+    position: absolute;
+    top: -50px;
+    width: 100%;
+    height: 100%;
+    z-index: 4;
+}
+
+.topping {
+    position: absolute;
+    width: 60px;
+    filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.1));
+}
+
+.t1 {
+    left: 40%;
+    top: 20%;
+}
+
+.t2 {
+    left: 60%;
+    top: 25%;
+    width: 40px;
+}
+
+.t3 {
+    left: 30%;
+    top: 30%;
+}
+
+.t4 {
+    left: 50%;
+    top: 10%;
+    width: 30px;
+}
